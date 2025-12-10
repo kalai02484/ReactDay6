@@ -1,16 +1,58 @@
-# React + Vite
+# ReactDay6
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+A small React application used for learning and experimenting with React concepts (hooks, components, routing, state management). Intended as a Day 6 workshop/demo project.
 
-Currently, two official plugins are available:
+## Prerequisites
+- Node.js (>= 14)
+- npm or yarn
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Setup
+1. Clone the repository or copy project files.
+2. Install dependencies:
+    - npm: `npm install`
+    - yarn: `yarn`
 
-## React Compiler
+## Available Scripts
+- `npm start` / `yarn start`  
+  Start the development server (usually at http://localhost:3000).
+- `npm run build` / `yarn build`  
+  Create a production build in the `build/` folder.
+- `npm test` / `yarn test`  
+  Run tests (if present).
+- `npm run lint` / `yarn lint`  
+  Run linter (if configured).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Adjust scripts in package.json as needed.
 
-## Expanding the ESLint configuration
+## Project Structure (suggested)
+```
+/public
+/src
+  /assets
+  /components
+  /pages
+  /hooks
+  /context
+  App.js
+  index.js
+README.md
+package.json
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Development Notes
+- Use functional components and hooks (useState, useEffect, useContext) for consistency.
+- Keep components small and focused.
+- Centralize global state in context or a state manager if needed.
+- Add unit tests for critical components.
+
+## Deployment
+- Build with `npm run build` and deploy the `build/` folder to static hosting (Netlify, Vercel, GitHub Pages, etc.).
+
+## Contributing
+- Open issues for bugs or feature requests.
+- Create pull requests against `main` branch.
+- Follow existing code style and update tests where applicable.
+
+## Author
+Project created for React Day 6 workshop/session.
